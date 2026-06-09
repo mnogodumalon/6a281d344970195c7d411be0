@@ -6,7 +6,6 @@ import { ErrorBoundary } from '@/components/ErrorBoundary';
 import { ErrorBusProvider } from '@/components/ErrorBus';
 import { Layout } from '@/components/Layout';
 import DashboardOverview from '@/pages/DashboardOverview';
-import { WorkflowPlaceholders } from '@/components/WorkflowPlaceholders';
 import AdminPage from '@/pages/AdminPage';
 import BuchungenPage from '@/pages/BuchungenPage';
 import BuchungenDetailPage from '@/pages/BuchungenDetailPage';
@@ -31,7 +30,7 @@ export default function App() {
               {/* <public:routes> */}
               {/* </public:routes> */}
               <Route element={<Layout />}>
-                <Route index element={<><div className="mb-8"><WorkflowPlaceholders /></div><DashboardOverview /></>} />
+                <Route index element={<DashboardOverview />} />
                 <Route path="buchungen" element={<BuchungenPage />} />
                 <Route path="buchungen/:id" element={<BuchungenDetailPage />} />
                 <Route path="kunden" element={<KundenPage />} />

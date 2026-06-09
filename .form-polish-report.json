@@ -1,0 +1,16 @@
+{
+  "entities": {
+    "Buchungen": {
+      "placeholders_set": 9,
+      "defaults_keys": ["beginn", "ende", "gaestezahl", "status"],
+      "computed_keys": ["_veranstaltung_dauer_stunden"],
+      "reason": "Veranstaltungsverwaltung mit Termin-Pair (beginn/ende) — Dauer berechnet. Keine Preisfelder oder applookup-Ketten, daher nur Dauer-Computed. Status und Gäste mit Defaults für schnellere Dateneingabe."
+    },
+    "Kunden": {
+      "placeholders_set": 9,
+      "defaults_keys": [],
+      "computed_keys": [],
+      "reason": "Reine Stammdaten ohne Berechnung — nur Kontaktinformation (Text, Email, Telefon, Adresse). Keine Numerik, keine Lookup-Preis-Ketten, keine Datumspaare mit berechneter Bedeutung."
+    }
+  }
+}

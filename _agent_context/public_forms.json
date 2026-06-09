@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "forms": [
+    {
+      "entity": "buchungen",
+      "app_id": "6a281d230aab29a5125da85c",
+      "path": "/rest/apps/6a281d230aab29a5125da85c/records",
+      "allowed_fields": [
+        "veranstaltungstitel",
+        "veranstaltungsart",
+        "beginn",
+        "ende",
+        "gaestezahl",
+        "status",
+        "besondere_wuensche",
+        "interne_anmerkungen"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Buchungen — Formular"
+    },
+    {
+      "entity": "kunden",
+      "app_id": "6a281d1f9257cd0c1a7ef88e",
+      "path": "/rest/apps/6a281d1f9257cd0c1a7ef88e/records",
+      "allowed_fields": [
+        "vorname",
+        "nachname",
+        "unternehmen",
+        "email",
+        "telefon",
+        "strasse",
+        "hausnummer",
+        "postleitzahl",
+        "ort"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Kunden — Formular"
+    }
+  ]
+}

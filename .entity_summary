@@ -1,0 +1,3 @@
+- Buchungen (buchungen): kunde[applookup/select], veranstaltungstitel[string/text], veranstaltungsart[lookup/select], beginn[date/datetimeminute], ende[date/datetimeminute], gaestezahl[number], status[lookup/select], besondere_wuensche[string/textarea], interne_anmerkungen[string/textarea], angebotsdokument[file]
+  → kunde links to app_id 6a281d1f9257cd0c1a7ef88e
+- Kunden (kunden): vorname[string/text], nachname[string/text], unternehmen[string/text], email[string/email], telefon[string/tel], strasse[string/text], hausnummer[string/text], postleitzahl[string/text], ort[string/text]

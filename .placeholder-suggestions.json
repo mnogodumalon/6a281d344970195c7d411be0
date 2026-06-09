@@ -1,0 +1,24 @@
+{
+  "BuchungenDialog.tsx": {
+    "kunde": "Welcher Kunde?",
+    "veranstaltungstitel": "z. B. Hochzeitsfeier Schmidt",
+    "veranstaltungsart": "z. B. Hochzeit, Tagung",
+    "beginn": "Wann beginnt die Veranstaltung?",
+    "ende": "Wann endet die Veranstaltung?",
+    "gaestezahl": "z. B. 80",
+    "status": "z. B. Anfrage, Bestätigt",
+    "besondere_wuensche": "Spezielle Wünsche, Dienstleistungen, Dekoration...",
+    "interne_anmerkungen": "Interne Notizen, Besonderheiten..."
+  },
+  "KundenDialog.tsx": {
+    "vorname": "z. B. Max",
+    "nachname": "z. B. Müller",
+    "unternehmen": "z. B. Müller GmbH",
+    "email": "z. B. max@beispiel.de",
+    "telefon": "z. B. +49 30 12345678",
+    "strasse": "z. B. Hauptstraße",
+    "hausnummer": "z. B. 42",
+    "postleitzahl": "z. B. 10115",
+    "ort": "z. B. Berlin"
+  }
+}
